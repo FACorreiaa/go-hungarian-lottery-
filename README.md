@@ -73,4 +73,3 @@ superior than 1TB.
 
 and run in with your data file:
 ```./hungarian_lottery_linux path/to/your/input.txt```
-# go-hungarian-lottery-
